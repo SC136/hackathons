@@ -592,6 +592,23 @@
                 "david",
                 "ishan"
             ]
+        },
+        {
+            "year": 2026,
+            "date": "26-12-2026",
+            "name": "NavUtkarsh × Leo Hackathon 2026",
+            "result": "Finalist",
+            "description": "PortSync, our 3D port simulator, got us through round one. In the final, we built Nirmaan to track crews, materials and spending across construction sites.",
+            "location": "Palghar - Boisar",
+            "duration": "12 hours",
+            "projectUrl": "https://github.com/Chronos778/Nirmaan",
+            "liveUrl": "https://nirmaan-green-delta.vercel.app",
+            "team": [
+                "sc",
+                "maithil",
+                "sai",
+                "arya"
+            ]
         }
     ]
 }
